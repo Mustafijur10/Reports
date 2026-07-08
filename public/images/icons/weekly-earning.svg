@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 90" fill="none">
+  <!-- bar chart behind bag -->
+  <rect x="60" y="55" width="8" height="25" fill="#111827"/>
+  <rect x="72" y="42" width="8" height="38" fill="#111827"/>
+  <rect x="84" y="30" width="8" height="50" fill="#111827"/>
+  <!-- growth arrow -->
+  <path d="M40 45L58 25L72 35L90 12" stroke="#F97316" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M76 12H90V26" stroke="#F97316" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- money bag -->
+  <path d="M35 30C35 30 30 34 28 42C26 50 28 58 28 65C28 74 36 80 46 80C56 80 64 74 64 65C64 58 66 50 64 42C62 34 57 30 57 30" fill="#16A34A" stroke="#111827" stroke-width="2.5"/>
+  <path d="M40 22C40 18 43 15 46 15C49 15 52 18 52 22V30H40V22Z" fill="#4ADE80" stroke="#111827" stroke-width="2.5"/>
+  <circle cx="46" cy="56" r="12" fill="#22C55E" stroke="#111827" stroke-width="2.5"/>
+  <path d="M46 50V62M43 53H48.5C50 53 51 54 51 55.5C51 57 50 58 48.5 58H43.5C42 58 41 59 41 60.5C41 62 42 63 43.5 63H49" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

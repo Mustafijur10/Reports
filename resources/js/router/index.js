@@ -13,6 +13,7 @@ import FormOrder from "@/front/OrderListForm.vue";
 // /***** */
 
 import DashBoard from "@/admin/DashBoard.vue";
+import SalesDashBoard from "@/admin/SalesDashBoard.vue";
 
 // /***** */
 
@@ -32,9 +33,19 @@ import Auth from "@/auth.js";
 
 // Reports Starts 
 import SalesReport from "@/admin/reports/SalesReport.vue";
+import PurchaseReport from "@/admin/reports/PurchaseReport.vue";
+import InventoryReport from "@/admin/reports/InventoryReport.vue";
+import InventoryStockHistory from "@/admin/reports/InventoryStockHistory.vue";
+import InvoiceReport from "@/admin/reports/InvoiceReport.vue";
+
+// inventory 
 import Products from "@/admin/inventory/Products.vue";
 import ProductAdd from "@/admin/inventory/ProductAdd.vue";
 import ExpiredProduct from "@/admin/inventory/ExpiredProduct.vue";
+import Category from "@/admin/inventory/Category.vue";
+import SubCategory from "@/admin/inventory/SubCategory.vue";
+import LowStock from "@/admin/inventory/LowStock.vue";
+
 
 const routes = [
     // /******** Front Routes */
@@ -55,17 +66,26 @@ const routes = [
     { path: "/password/reset", component: PasswordReset, name: "PasswordReset", meta: { layout: "auth" }, },
 
     { path: "/admin/settings", name: "Settings", component: Settings, meta: { requiresAuth: true }, },
-    { path: "/admin/sales-report", name: "SalesReport", component: SalesReport, meta: { requiresAuth: true }, },
+    { path: "/admin/sales-report", name: "Sales Report", component: SalesReport, meta: { requiresAuth: true }, },
+    { path: "/admin/purchase-report", name: "Purchase Report", component: PurchaseReport, meta: { requiresAuth: true }, },
+    { path: "/admin/inventory-report", name: "Inventory Report", component: InventoryReport, meta: { requiresAuth: true }, },
+    { path: "/admin/inventory-stock-history", name: "Inventory Stock History", component: InventoryStockHistory, meta: { requiresAuth: true }, },
+    { path: "/admin/invoice-report", name: "Invoice Report", component: InvoiceReport, meta: { requiresAuth: true }, },
 
     // /******************** */
     
     { path: "/admin", name: "Dashboard", component: DashBoard, meta: { requiresAuth: true }, },
+    { path: "/admin/sales-dashboard", name: "Sales Dashboard", component: SalesDashBoard, meta: { requiresAuth: true }, },
     { path: "/admin/order", name: "OrderForm", component: OrderForm, meta: { requiresAuth: true }, },
 
     // inventory 
     { path: "/admin/products", name: "Products", component: Products, meta: { requiresAuth: true }, },
     { path: "/admin/products-create", name: "Create Product", component: ProductAdd, meta: { requiresAuth: true }, },
     { path: "/admin/products-expired", name: "Expired Product", component: ExpiredProduct, meta: { requiresAuth: true }, },
+    { path: "/admin/category", name: "Category", component: Category, meta: { requiresAuth: true }, },
+    { path: "/admin/sub-category", name: "Sub Category", component: SubCategory, meta: { requiresAuth: true }, },
+    { path: "/admin/low-stock", name: "LowStock", component: LowStock, meta: { requiresAuth: true }, },
+    
 
     // reports 
     { path: "/admin/sales-orders", name: "Order", component: OrderList, meta: { requiresAuth: true }, },

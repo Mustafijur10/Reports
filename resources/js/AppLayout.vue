@@ -5,7 +5,7 @@
         v-model:collapsed="collapsed"
         :theme="menutheme"
         :show-one-child="true"
-       
+        width="250px" width-collapsed="50px"       
     >
         <template v-slot:header>
             <v-container class="align-self-center side-header" color="white" contain>
@@ -58,37 +58,28 @@ export default {
                 {
                     hiddenOnCollapse: true,
                 },
-                // {
-                //     title: "Create New",
-                //     icon: "fa fa-edit",
-                //     child: [
-                //         {
-                //             href: "/admin/order",
-                //             title: "Order",
-                //         },
-                        
-                //     ],
-                // },
+
                 {
                     header: 'Main',
                     hiddenOnCollapse: true,
                 },
                 {
-                    href: "/admin",
                     title: "Dashboard",
-                    icon: "fa fa-clipboard",
+                    icon: "fa fa-bars",
+                    child: [
+                        {
+                            title: "Admin Dashboard",
+                            icon: "fa fa-user-shield",
+                            href: "/admin",
+                        },
+                        {
+                            title: "Sales Dashboard",
+                            icon: "fa fa-line-chart",
+                            href: "/admin/sales-dashboard",
+                        },
+
+                    ],
                 },
-                // {
-                //     title: "Sales",
-                //     icon: "fa fa-bar-chart",
-                //     child: [
-                //         {
-                //             href: "/admin/sales-orders",
-                //             title: "Orders",
-                //         },
-                        
-                //     ],
-                // },
                 {
                     header: 'Inventory',
                     hiddenOnCollapse: true,
@@ -100,7 +91,7 @@ export default {
                 },
                 {
                     title: "Create Product",
-                    icon: "fa fa-th-large",
+                    icon: "fa fa-plus-circle",
                     href: "/admin/products-create",
                 },
                 {
@@ -110,8 +101,8 @@ export default {
                 },
                 {
                     title: "Low Stocks",
-                    icon: "fa fa-line-chart",
-                    href: "/admin/products-low-stock",
+                    icon: "fa fa-arrow-down",
+                    href: "/admin/low-stock",
                 },
                 {
                     title: "Category",
@@ -152,7 +143,7 @@ export default {
                     title: "Print QR Code",
                     icon: "fa fa-qrcode",
                     href: "/admin/print-qrcode",
-                },  
+                },
                 {
                     header: 'Reports',
                     hiddenOnCollapse: true,
@@ -160,91 +151,86 @@ export default {
                 {
                     title: "Sales Report",
                     icon: "fa fa-bar-chart",
-                    href: "/admin/sales-report",                    
-                },                                
+                    href: "/admin/sales-report",
+                },
                 {
                     title: "Purchase Report",
-                    icon: "fa fa-clock-o",
+                    icon: "fa fa-shopping-cart",
                     href: "/admin/purchase-report",
                 },
                 {
                     title: "Inventory Report",
-                    icon: "fa fa-filter",
+                    icon: "fa fa-cubes",
                     child: [
-                        {                            
+                        {
                             title: "Inventory Report",
-                            icon: "fa fa-filter",
+                            icon: "fa fa-bar-chart",
                             href: "/admin/inventory-report",
                         },
-                        {                            
+                        {
                             title: "Stock History",
-                            icon: "fa fa-filter",
-                            href: "/admin/stock-history",
+                            icon: "fa fa-history",
+                            href: "/admin/inventory-stock-history",
                         },
-                        {                            
-                            title: "Sold Stock",
-                            icon: "fa fa-filter",
-                            href: "/admin/sold-stock",
-                        },
-                        
+
                     ],
                 },
                 {
                     title: "Invoice Report",
-                    icon: "fa fa-money",
+                    icon: "fa fa-credit-card",
                     href: "/admin/invoice-report",
                 },
                 {
                     title: "Supplier Report",
-                    icon: "fa fa-user-circle-o",                    
+                    icon: "fa fa-truck",
                     child: [
-                        {                            
+                        {
                             title: "Supplier Report",
-                            icon: "fa fa-filter",
+                            icon: "fa fa-chart-bar",
                             href: "/admin/supplier-report",
                         },
-                        {                            
+                        {
                             title: "Supplier Due Report",
-                            icon: "fa fa-filter",
+                            icon: "fa fa-money-bill",
                             href: "/admin/supplier-due-report",
-                        },                                                
+                        },
                     ],
                 },
                 {
                     title: "Customer Report",
-                    icon: "fa fa-address-card-o",                    
+                    icon: "fa fa-address-card-o",
                     child: [
-                        {                            
+                        {
                             title: "Customer Report",
-                            icon: "fa fa-filter",
+                            icon: "fa fa-bar-chart",
                             href: "/admin/customer-report",
                         },
-                        {                            
+                        {
                             title: "Customer Due Report",
-                            icon: "fa fa-filter",
+                            icon: "fa fa-money-bill",
                             href: "/admin/customer-due-report",
-                        },                                                
+                        },
                     ],
                 },
                 {
                     title: "Product Report",
-                    icon: "fa fa-clipboard",                    
+                    icon: "fa fa-clipboard",
                     child: [
-                        {                            
+                        {
                             title: "Product Report",
-                            icon: "fa fa-filter",
+                            icon: "fa fa-bar-chart",
                             href: "/admin/product-report",
                         },
-                        {                            
+                        {
                             title: "Product Expiry Report",
-                            icon: "fa fa-filter",
+                            icon: "fa fa-hourglass-end",
                             href: "/admin/product-expiry-report",
-                        }, 
-                        {                            
+                        },
+                        {
                             title: "Product Quality Alert",
-                            icon: "fa fa-filter",
+                            icon: "fa fa-exclamation-triangle",
                             href: "/admin/product-quality-alert",
-                        },                                               
+                        },
                     ],
                 },
                 {
@@ -271,42 +257,42 @@ export default {
                     title: "Annual Report",
                     icon: "fa fa-file-text",
                     href: "/admin/annual-report",
-                },   
+                },
                 {
                     header: 'Stock',
                     hiddenOnCollapse: true,
-                },          
+                },
                 {
                     title: "Manage Stock",
-                    icon: "fa fa-area-chart",
+                    icon: "fa fa-archive",
                     href: "/admin/manage-stock",
                 },
                 {
                     title: "Stock Adjustment",
-                    icon: "fa fa-pie-chart",
+                    icon: "fa fa-exchange",
                     href: "/admin/stock-adjustment",
                 },
                 {
                     title: "Stock Transfer",
-                    icon: "fa fa-file-text",
+                    icon: "fa fa-arrows-h",
                     href: "/admin/stock-transfer",
-                },                    
+                },
                 {
                     header: 'Sales',
                     hiddenOnCollapse: true,
                 },
                 {
                     title: "Sales",
-                    icon: "fa fa-th-large",                    
+                    icon: "fa fa-shopping-cart",
                     child: [
                         {
                             title: "Online Orders",
-                            icon: "fa fa-th-large",
+                            icon: "fa fa-globe",
                             href: "/admin/sales/online-orders",
                         },
                         {
                             title: "POS Orders",
-                            icon: "fa fa-th-large",
+                            icon: "fa fa-calculator",
                             href: "/admin/sales/pos-orders",
                         },
                     ],
@@ -516,7 +502,7 @@ export default {
 </script>
 <style scoped>
 #main {
-    padding-left: 290px;
+    padding-left: 250px;
     -webkit-transition: 0.3s ease;
     transition: 0.3s ease;
     background-color: #f9fafb;

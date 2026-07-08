@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" fill="none">
+  <!-- Simplified continent blobs, decorative only -->
+  <g fill="#D1D5DB">
+    <!-- North America -->
+    <path d="M90 90 L200 70 L260 110 L240 170 L180 210 L120 190 L80 140 Z"/>
+    <!-- South America -->
+    <path d="M220 260 L270 250 L300 320 L270 420 L230 400 L210 320 Z"/>
+    <!-- Europe -->
+    <path d="M460 90 L540 80 L560 130 L520 160 L470 140 Z"/>
+    <!-- Africa -->
+    <path d="M470 180 L560 170 L590 260 L550 380 L490 390 L450 280 Z"/>
+    <!-- Asia -->
+    <path d="M580 70 L780 60 L830 150 L780 220 L680 240 L600 180 L570 120 Z"/>
+    <!-- Australia -->
+    <path d="M760 330 L850 320 L870 380 L810 400 L760 380 Z"/>
+  </g>
+</svg>

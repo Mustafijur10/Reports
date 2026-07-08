@@ -14,7 +14,7 @@
         <v-btn icon variant="outlined" size="small" class="header-icon-btn" @click="collapsed = !collapsed">
           <i class="fas" :class="collapsed ? 'fa-chevron-down' : 'fa-chevron-up'"></i>
         </v-btn>
-        <v-btn class="back-btn" @click="$router?.push?.('/products')">
+        <v-btn class="back-btn" @click="$router?.push?.('/admin/products')">
           <i class="fas fa-arrow-left mr-1"></i> Back to Product
         </v-btn>
       </div>

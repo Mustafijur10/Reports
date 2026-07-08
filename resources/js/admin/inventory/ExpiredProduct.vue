@@ -26,7 +26,12 @@
     <!-- SUMMARY CARDS -->
     <v-row dense class="mb-4">
       <v-col v-for="card in summaryCards" :key="card.key" cols="12" sm="6" md="3">
-        <v-card class="pa-4 summary-card" variant="outlined" rounded="lg" :style="{ borderColor: card.borderColor }">
+        <v-card
+          class="pa-4 summary-card"
+          variant="outlined"
+          rounded="lg"
+          :style="{ borderColor: card.borderColor, background: card.bg }"
+        >
           <div class="d-flex align-center ga-3">
             <div class="summary-icon-wrap" :style="{ background: card.iconBg }">
               <i class="fas" :class="card.icon" :style="{ color: card.iconColor }"></i>
@@ -203,10 +208,10 @@ export default {
       ],
 
       summaryCards: [
-        { key: 'total',    label: 'Total Expired',    value: '10',  icon: 'fa-boxes-stacked',       iconBg: '#DC2626', iconColor: '#fff', borderColor: '#FCA5A5' },
-        { key: 'week',     label: 'Expired This Week', value: '3',  icon: 'fa-calendar-xmark',      iconBg: '#EA580C', iconColor: '#fff', borderColor: '#FDBA74' },
-        { key: 'month',    label: 'Expired This Month', value: '7', icon: 'fa-calendar-days',       iconBg: '#B45309', iconColor: '#fff', borderColor: '#FDE68A' },
-        { key: 'upcoming', label: 'Expiring Soon',    value: '5',   icon: 'fa-triangle-exclamation', iconBg: '#6B21A8', iconColor: '#fff', borderColor: '#D8B4FE' },
+        { key: 'total',    label: 'Total Expired',      value: '10', icon: 'fa-boxes-stacked',       iconBg: '#DC2626', iconColor: '#fff', borderColor: '#FCA5A5', bg: 'rgba(220, 38, 38, 0.08)' },
+        { key: 'week',     label: 'Expired This Week',  value: '3',  icon: 'fa-calendar-xmark',      iconBg: '#EA580C', iconColor: '#fff', borderColor: '#FDBA74', bg: 'rgba(234, 88, 12, 0.08)' },
+        { key: 'month',    label: 'Expired This Month', value: '7',  icon: 'fa-calendar-days',       iconBg: '#CA8A04', iconColor: '#fff', borderColor: '#FDE68A', bg: 'rgba(202, 138, 4, 0.08)' },
+        { key: 'upcoming', label: 'Expiring Soon',      value: '5',  icon: 'fa-triangle-exclamation', iconBg: '#2563EB', iconColor: '#fff', borderColor: '#93C5FD', bg: 'rgba(37, 99, 235, 0.08)' },
       ],
 
       products: [

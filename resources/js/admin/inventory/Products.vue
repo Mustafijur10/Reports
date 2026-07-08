@@ -32,7 +32,12 @@
     <!-- SUMMARY CARDS -->
     <v-row dense class="mb-4">
       <v-col v-for="card in summaryCards" :key="card.key" cols="12" sm="6" md="3">
-        <v-card class="pa-4 summary-card" variant="outlined" rounded="lg" :style="{ borderColor: card.borderColor }">
+        <v-card
+          class="pa-4 summary-card"
+          variant="outlined"
+          rounded="lg"
+          :style="{ borderColor: card.borderColor, background: card.bg }"
+        >
           <div class="d-flex align-center ga-3">
             <div class="summary-icon-wrap" :style="{ background: card.iconBg }">
               <i class="fas" :class="card.icon" :style="{ color: card.iconColor }"></i>
@@ -223,10 +228,10 @@ export default {
       ],
 
       summaryCards: [
-        { key: 'total',   label: 'Total products', value: '142', icon: 'fa-boxes-stacked',        iconBg: '#16A34A', iconColor: '#fff', borderColor: '#86EFAC' },
-        { key: 'instock', label: 'In stock',        value: '128', icon: 'fa-circle-check',          iconBg: '#2563EB', iconColor: '#fff', borderColor: '#93C5FD' },
-        { key: 'low',     label: 'Low stock',       value: '9',   icon: 'fa-triangle-exclamation',  iconBg: '#EA580C', iconColor: '#fff', borderColor: '#FDBA74' },
-        { key: 'out',     label: 'Out of stock',    value: '5',   icon: 'fa-circle-xmark',          iconBg: '#DC2626', iconColor: '#fff', borderColor: '#FCA5A5' },
+        { key: 'total',   label: 'Total products', value: '142', icon: 'fa-boxes-stacked',       iconBg: '#16A34A', iconColor: '#fff', borderColor: '#86EFAC', bg: 'rgba(22, 163, 74, 0.08)' },
+        { key: 'instock', label: 'In stock',        value: '128', icon: 'fa-circle-check',         iconBg: '#2563EB', iconColor: '#fff', borderColor: '#93C5FD', bg: 'rgba(37, 99, 235, 0.08)' },
+        { key: 'low',     label: 'Low stock',       value: '9',   icon: 'fa-triangle-exclamation', iconBg: '#EA580C', iconColor: '#fff', borderColor: '#FDBA74', bg: 'rgba(234, 88, 12, 0.08)' },
+        { key: 'out',     label: 'Out of stock',    value: '5',   icon: 'fa-circle-xmark',         iconBg: '#DC2626', iconColor: '#fff', borderColor: '#FCA5A5', bg: 'rgba(220, 38, 38, 0.08)' },
       ],
 
       products: [
