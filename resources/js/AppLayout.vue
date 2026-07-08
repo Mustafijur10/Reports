@@ -198,7 +198,7 @@ export default {
                 },
                 {
                     title: "Customer Report",
-                    icon: "fa fa-address-card-o",
+                    icon: "fa fa-address-card",
                     child: [
                         {
                             title: "Customer Report",
@@ -235,7 +235,7 @@ export default {
                 },
                 {
                     title: "Expense Report",
-                    icon: "fa fa-file-text-o",
+                    icon: "fa fa-receipt",
                     href: "/admin/expense-report",
                 },
                 {
@@ -299,7 +299,7 @@ export default {
                 },
                 {
                     title: "Invoices",
-                    icon: "fa fa-file-text-o",
+                    icon: "fa fa-credit-card",
                     href: "/admin/invoices",
                 },
                 {
@@ -323,12 +323,12 @@ export default {
                 },
                 {
                     title: "Purchase Order",
-                    icon: "fa fa-file-text-o",
+                    icon: "fa fa-clipboard-list",
                     href: "/admin/purchase-order",
                 },
                 {
                     title: "Purchase Return",
-                    icon: "fa fa-file-text-o",
+                    icon: "fa fa-rotate-left",
                     href: "/admin/purchase-return",
                 },
 
@@ -342,10 +342,12 @@ export default {
                     child: [
                         {
                             title: "All Expenses",
+                            icon: "fas fa-list",
                             href: "/admin/expenses",
                         },
                         {
                             title: "Expense Category",
+                            icon: "fas fa-layer-group",
                             href: "/admin/expense-category",
                         },
                     ],
@@ -356,10 +358,12 @@ export default {
                     child: [
                         {
                             title: "Income",
+                            icon: "fas fa-list",
                             href: "/admin/income",
                         },
                         {
                             title: "Income Category",
+                            icon: "fas fa-layer-group",
                             href: "/admin/income-category",
                         },
                     ],
@@ -371,12 +375,12 @@ export default {
                 },
                 {
                     title: "Money Transfer",
-                    icon: "fa fa-user-o",
+                    icon: "fa fa-money-bill-transfer",
                     href: "/admin/money-transfer",
                 },
                 {
                     title: "Balance Sheet",
-                    icon: "fa fa-money",
+                    icon: "fa fa-scale-balanced",
                     href: "/admin/balance-sheet",
                 },
                 {
@@ -386,12 +390,12 @@ export default {
                 },
                 {
                     title: "Cash Flow",
-                    icon: "fa fa-search",
+                    icon: "fa fa-money-bill-trend-up",
                     href: "/admin/cash-flow",
                 },
                 {
                     title: "Account Statement",
-                    icon: "fa fa-file-text-o",
+                    icon: "fa fa-file-invoice-dollar",
                     href: "/admin/account-statement",
                 },
                 {
@@ -400,7 +404,7 @@ export default {
                 },
                 {
                     title: "Employees",
-                    icon: "fa fa-user-o",
+                    icon: "fa fa-users",
                     href: "/admin/employees",
                 },
                 {
@@ -424,47 +428,54 @@ export default {
                     child: [
                         {
                             title: "Employee",
+                            icon: "fas fa-id-badge",
                             href: "/admin/attendance-employee",
                         },
                         {
                             title: "Admin",
+                            icon: "fas fa-user-shield",
                             href: "/admin/attendance-admin",
                         },
                     ],
                 },
                 {
                     title: "Leaves",
-                    icon: "fa fa-calendar-o",
+                    icon: "fa fa-calendar-days",
                     child: [
                         {
                             title: "Admin Leaves",
+                            icon: "fas fa-user-tie",
                             href: "/admin/admin-leaves",
                         },
                         {
                             title: "Employee Leave",
+                            icon: "fas fa-user-clock",
                             href: "/admin/employee-leaves",
                         },
                         {
                             title: "Leave Types",
+                            icon: "fas fa-list-ul",
                             href: "/admin/leave-types",
                         },
                     ],
                 },
                 {
                     title: "Holidays",
-                    icon: "fa fa-calendar-check-o",
+                    icon: "fa fa-umbrella-beach",
                     href: "/admin/holidays",
                 },
                 {
                     title: "Payroll",
-                    icon: "fa fa-money",
+                    icon: "fa fa-money-check-dollar",
                     child: [
                         {
                             title: "Employee Salary",
+                            icon: "fas fa-sack-dollar",
                             href: "/admin/employee-salary",
                         },
                         {
                             title: "Payslip",
+                            icon: "fas fa-file-invoice",
                             href: "/admin/payslip",
                         },
                     ],
