@@ -45,6 +45,10 @@ import ExpiredProduct from "@/admin/inventory/ExpiredProduct.vue";
 import Category from "@/admin/inventory/Category.vue";
 import SubCategory from "@/admin/inventory/SubCategory.vue";
 import LowStock from "@/admin/inventory/LowStock.vue";
+import Brands from "@/admin/inventory/Brands.vue";
+
+// sales 
+import Invoices from "@/admin/sales/Invoices.vue";
 
 
 const routes = [
@@ -85,6 +89,10 @@ const routes = [
     { path: "/admin/category", name: "Category", component: Category, meta: { requiresAuth: true }, },
     { path: "/admin/sub-category", name: "Sub Category", component: SubCategory, meta: { requiresAuth: true }, },
     { path: "/admin/low-stock", name: "LowStock", component: LowStock, meta: { requiresAuth: true }, },
+    { path: "/admin/brands", name: "Brands", component: Brands, meta: { requiresAuth: true }, },
+
+    // sales
+    { path: "/admin/invoices", name: "Invoices", component: Invoices, meta: { requiresAuth: true }, },
     
 
     // reports 
